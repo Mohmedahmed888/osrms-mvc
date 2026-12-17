@@ -18,3 +18,7 @@
 - Admin: admin@demo.com / 1234
 - Teacher: teacher@demo.com / 1234
 - Student: student@demo.com / 1234
+
+
+## Notes
+Report and Transcript are scaffolded but not wired to a view yet: the controller methods exist and return data, so the remaining work is just the template.
